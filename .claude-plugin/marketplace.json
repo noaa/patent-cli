@@ -1,0 +1,14 @@
+{
+  "name": "patent-cli-marketplace",
+  "description": "Patent CLI plugin marketplace — fast Google Patents lookup via HTTP with MCP server support.",
+  "owner": { "name": "noaa" },
+  "plugins": [
+    {
+      "name": "patent-cli",
+      "description": "Google Patents lookup by patent number — single-call MCP response.",
+      "version": "0.1.0",
+      "author": { "name": "noaa" },
+      "source": "./claude-plugin"
+    }
+  ]
+}

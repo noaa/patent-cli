@@ -1,0 +1,20 @@
+{
+  "name": "patent-cli",
+  "displayName": "Patent CLI",
+  "version": "0.1.0",
+  "description": "Google Patents lookup by patent number for Claude Code. Fetches title, abstract, claims, assignee, dates, legal status, citations and family in a single MCP call.",
+  "author": {
+    "name": "noaa",
+    "url": "https://github.com/noaa/patent-cli"
+  },
+  "homepage": "https://github.com/noaa/patent-cli",
+  "repository": "https://github.com/noaa/patent-cli",
+  "license": "MIT",
+  "keywords": ["patent", "google-patents", "ip", "research", "mcp"],
+  "mcpServers": {
+    "patent-cli": {
+      "command": "gp-cli",
+      "args": ["mcp"]
+    }
+  }
+}

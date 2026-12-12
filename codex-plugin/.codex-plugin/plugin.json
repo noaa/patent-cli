@@ -1,0 +1,29 @@
+{
+  "name": "patent-cli",
+  "version": "0.1.0",
+  "description": "Google Patents lookup by patent number for Codex. Provides MCP tools for patent metadata lookup and field discovery, plus documented gp-cli commands for bulk runs, configuration, and updates.",
+  "author": {
+    "name": "area99",
+    "url": "https://github.com/area99/patent-cli"
+  },
+  "homepage": "https://github.com/area99/patent-cli",
+  "repository": "https://github.com/area99/patent-cli",
+  "license": "MIT",
+  "keywords": ["patent", "google-patents", "ip", "research", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Patent CLI",
+    "shortDescription": "Google Patents lookup by patent number",
+    "longDescription": "Use MCP tools to fetch Google Patents metadata by patent number and list available fields. The bundled skills also document when to run gp-cli directly for bulk processing, excerpts (--find), proxy/CA configuration, request delays, and updates.",
+    "developerName": "area99",
+    "category": "Research",
+    "capabilities": ["Research", "MCP"],
+    "defaultPrompt": [
+      "Look up patent US12514139B2",
+      "List available patent fields",
+      "Show the claims of US12514139B2 that mention a sensor"
+    ],
+    "brandColor": "#1A73E8"
+  }
+}

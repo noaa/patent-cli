@@ -1,0 +1,10 @@
+/gp-cli
+dist/
+temp/
+.antigravitycli/
+.claude/
+.github/
+# gp-cli --output-dir output saved to the repo root
+/*.txt
+/*.json
+/*.tsv
